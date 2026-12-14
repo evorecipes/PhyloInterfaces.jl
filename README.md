@@ -2,6 +2,14 @@
 
 Lightweight, zero-dependency shared interface package for the [`evorecipes`](https://github.com/evorecipes) phylogenetic and phylodynamic Julia ecosystem — bridging [`PhyloInference.jl`](https://github.com/evorecipes/PhyloInference.jl) and [`Phylodynamics.jl`](https://github.com/evorecipes/Phylodynamics.jl) with zero export collisions and zero heavy dependencies.
 
+## Installation
+
+```julia
+using Pkg
+Pkg.Registry.add(url = "https://github.com/evorecipes/EvorecipesRegistry.git")
+Pkg.add("PhyloInterfaces")
+```
+
 ## Shared Contracts
 
 - **Abstract type hierarchy**: `AbstractPhyloTree`, `AbstractUnrootedTree`, `AbstractRootedTree`, `AbstractTimeTree`, `AbstractDemographicTrajectory`, `AbstractTreePrior`, `AbstractStructuredCoalescentPrior`.
